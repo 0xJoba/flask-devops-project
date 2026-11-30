@@ -2,15 +2,17 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
+
 @app.route('/')
 def home():
     return jsonify({"message": "Hello from Adel's DevOps project!"})
+
 
 @app.route('/health')
 def health():
     return jsonify({"status": "healthy"})
 
- 
+
 @app.route('/version')
 def version():
     return jsonify({"version": "1.0.0"})
