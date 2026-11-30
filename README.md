@@ -1,3 +1,5 @@
+![CI](https://github.com/0xJoba/flask-devops-project/actions/workflows/ci.yml/badge.svg)
+
 # Flask DevOps Project
 
 A simple Flask web app I'm taking from code to cloud, step by step,
